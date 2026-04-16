@@ -1,3 +1,13 @@
+# 🎓 My Contributions to Oppia
+> *I am an active contributor to this project, focusing on improving the learning experience through bug fixes and code optimizations.*
+
+### 🛠️ What I've Done:
+* *Bug Fixes:* Resolved core issues to improve platform stability.
+* *Code Quality:* Submitted PRs for cleaner and more efficient code.
+* *Collaboration:* Working with the global Oppia team.
+
+---
+(Original project documentation starts below)
 # [Oppia](https://www.oppia.org) [![Full-stack tests](https://github.com/oppia/oppia/actions/workflows/full_stack_tests.yml/badge.svg)](https://github.com/oppia/oppia/actions/workflows/full_stack_tests.yml)
 
 Oppia is an online learning tool that enables anyone to easily create and share interactive activities (called 'explorations'). These activities simulate a one-on-one conversation with a tutor, enabling students to learn by doing while getting feedback.
